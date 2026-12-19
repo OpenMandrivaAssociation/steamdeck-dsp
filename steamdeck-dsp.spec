@@ -3,10 +3,10 @@
 
 Name:		steamdeck-dsp
 Version:	0.77
-Release:	1
+Release:	2
 Source0:	https://steamdeck-packages.steamos.cloud/archlinux-mirror/sources/jupiter-main/steamdeck-dsp-%{version}-1.src.tar.gz
 Summary:	DSP files needed for audio on Steam Deck hardware
-URL:		https://github.com/steamdeck-dsp/steamdeck-dsp
+URL:		https://github.com/evlav/valve-hardware-audio-processing
 License:	GPL
 Group:		Hardware
 BuildRequires:	faust
